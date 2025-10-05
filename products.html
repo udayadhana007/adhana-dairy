@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | ADHANA DAIRY</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo-transparent-svg.svg" type="image/svg+xml" />
+  <meta name="description" content="Explore all ADHANA DAIRY products — milk, curd, butter, paneer, ghee, and more." />
+  <style>
+    /* Keep category expand/collapse styles here OR move to style.css */
+    .category-title {
+      cursor: pointer;
+      color: var(--accent-color, #2a7ae2);
+      user-select: none;
+      margin: 10px 0 6px;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+    .varieties-grid {
+      display: none;
+      margin-top: 16px;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+    .varieties-grid.active {
+      display: grid;
+    }
+    .variety-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 12px;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .variety-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(0,0,0,0.12);
+    }
+    .variety-card .thumb {
+      width: 100%;
+      height: 120px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+      margin-bottom: 8px;
+    }
+    .variety-card .thumb img {
+      max-width: 80%;
+      max-height: 100px;
+      object-fit: contain;
+    }
+    .variety-card h4 {
+      margin: 6px 0 4px;
+      font-size: 1rem;
+    }
+    .variety-card p {
+      font-size: 0.85rem;
+      opacity: 0.85;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo-transparent-svg.svg" alt="ADHANA DAIRY logo" />
+      </div>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Products</h1>
+      <p>From fresh milk to fresh products, explore the entire ADHANA DAIRY range.</p>
+    </div>
+  </section>
+
+  <!-- Categories Section (copied from home) -->
+  <section class="section muted">
+    <div class="container">
+      <h2>Shop by Categories</h2>
+      <p class="lead">Browse our dairy product categories to find what you love.</p>
+      <div class="grid">
+        <!-- Milk Category -->
+        <article class="card">
+          <div class="thumb"><img src="adhana milk.png" alt="Milk Category" /></div>
+          <h3 class="category-title" tabindex="0" role="button" aria-expanded="false" aria-controls="milk-varieties" id="milk-title">Milk</h3>
+          <p>Full cream and toned milk varieties.</p>
+          <div class="varieties-grid" id="milk-varieties" aria-labelledby="milk-title">
+            <article class="variety-card"><div class="thumb"><img src="adhana milk.png" alt="Full Cream Milk" /></div><h4>Full Cream Milk</h4><p>Rich and creamy milk.</p></article>
+            <article class="variety-card"><div class="thumb"><img src="adhana milk.png" alt="Toned Milk" /></div><h4>Toned Milk</h4><p>Balanced fat content for daily use.</p></article>
+            <article class="variety-card"><div class="thumb"><img src="adhana milk.png" alt="Flavored Milk" /></div><h4>Flavored Milk</h4><p>Delicious fruit flavors.</p></article>
+          </div>
+        </article>
+
+        <!-- Curd -->
+        <article class="card">
+          <div class="thumb"><img src="curd.png" alt="Curd Category" /></div>
+          <h3 class="category-title" tabindex="0" role="button" aria-expanded="false" aria-controls="curd-varieties" id="curd-title">Curd</h3>
+          <p>Classic and probiotic curds.</p>
+          <div class="varieties-grid" id="curd-varieties" aria-labelledby="curd-title">
+            <article class="variety-card"><div class="thumb"><img src="curd.png" alt="Classic Curd" /></div><h4>Classic Curd</h4><p>Thick and creamy traditional curd.</p></article>
+            <article class="variety-card"><div class="thumb"><img src="curd.png" alt="Probiotic Curd" /></div><h4>Probiotic Curd</h4><p>With live cultures for gut health.</p></article>
+          </div>
+        </article>
+
+        <!-- Butter -->
+        <article class="card">
+          <div class="thumb"><img src="butter.png" alt="Butter Category" /></div>
+          <h3 class="category-title" tabindex="0" role="button" aria-expanded="false" aria-controls="butter-varieties" id="butter-title">Butter</h3>
+          <p>Salted and unsalted options.</p>
+          <div class="varieties-grid" id="butter-varieties" aria-labelledby="butter-title">
+            <article class="variety-card"><div class="thumb"><img src="butter.png" alt="Salted Butter" /></div><h4>Salted Butter</h4><p>Rich with a hint of salt.</p></article>
+            <article class="variety-card"><div class="thumb"><img src="butter.png" alt="Unsalted Butter" /></div><h4>Unsalted Butter</h4><p>Pure and natural.</p></article>
+          </div>
+        </article>
+
+        <!-- Ice Cream -->
+        <article class="card">
+          <div class="thumb"><img src="ice cream.png" alt="Ice Cream Category" /></div>
+          <h3 class="category-title" tabindex="0" role="button" aria-expanded="false" aria-controls="icecream-varieties" id="icecream-title">Ice Cream</h3>
+          <p>Family packs and cones in flavours.</p>
+          <div class="varieties-grid" id="icecream-varieties" aria-labelledby="icecream-title">
+            <article class="variety-card"><div class="thumb"><img src="ice cream.png" alt="Classic Flavors" /></div><h4>Classic Flavors</h4><p>Vanilla, chocolate, strawberry.</p></article>
+            <article class="variety-card"><div class="thumb"><img src="ice cream.png" alt="Cones" /></div><h4>Cones</h4><p>Quick tasty treats.</p></article>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col"><h4>ADHANA DAIRY</h4><p>Farm-fresh goodness to your home.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="about.html">About</a><a href="products.html">Products</a><a href="recipes.html">Recipes</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    </div>
+    <p class="copy">&copy; 2025 ADHANA DAIRY. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Toggle categories
+    document.querySelectorAll('.category-title').forEach(title => {
+      title.addEventListener('click', () => toggleVarieties(title));
+      title.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleVarieties(title);
+        }
+      });
+    });
+    function toggleVarieties(title) {
+      const listId = title.getAttribute('aria-controls');
+      const list = document.getElementById(listId);
+      const expanded = title.getAttribute('aria-expanded') === 'true';
+      if (list) {
+        if (expanded) {
+          list.classList.remove('active');
+          title.setAttribute('aria-expanded', 'false');
+        } else {
+          list.classList.add('active');
+          title.setAttribute('aria-expanded', 'true');
+        }
+      }
+    }
+  </script>
+</body>
+</html>
